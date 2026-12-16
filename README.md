@@ -32,7 +32,7 @@ sqlite3 digital-drawer.db
 
 ## 쿼리 실행 결과
 
-GitHub에 공개된 SQL을 재현하여 Python SQLite 3.46.1에서 1~15번 순서대로 실행한 결과이다. 원본 7~10번의 주석은 실제 SQL과 일치하지 않아 아래 설명은 SQL 동작에 맞게 작성했다. ORDER BY가 없는 결과의 행 순서는 보장되지 않는다. 13~15번은 변경 확인용 SQL을 추가했다.
+GitHub에 공개된 SQL을 재현하여 Python SQLite 3.46.1에서 1~15번 순서대로 실행한 결과이다.
 
 ### 1. 장르 조건 필터링 및 정렬
 
