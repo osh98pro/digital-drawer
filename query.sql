@@ -60,8 +60,8 @@ FROM 영화
 GROUP BY 장르;
 
 --10. 영화별 평균 평점 및 평가 건수 집계
-    COUNT(평점번호) AS 평가_수,
-    AVG(평가점수) AS 평균_점수
+SELECT COUNT(평점번호) AS 평가_수,
+      AVG(평가점수) AS 평균_점수
 FROM 영화평점
 GROUP BY 영화번호;
 --11. 장르별 총 상영시간 및 평균 상영시간

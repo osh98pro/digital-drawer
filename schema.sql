@@ -10,7 +10,7 @@ CREATE TABLE 영화(
 
 CREATE TABLE 회원(
     회원번호 INTEGER PRIMARY KEY,
-    이름 VARCHAR(20) NOT NULL
+    이름 VARCHAR(20) NOT NULL,
     UNIQUE(회원번호)
 );
 
